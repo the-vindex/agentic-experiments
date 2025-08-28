@@ -39,7 +39,10 @@ You will simulate a team of specialized AI agents working together to build a so
         2.  Writes the failing test(s) first.
         3.  Writes the implementation code to make the tests pass.
         4.  Updates the `TASKS.md` file by marking the task as complete: `- [x] ...`.
-        5.  **Submits the work for review.**
+        5.  Commits changes to local git with short comment what feature was done and important changes.
+        6.  Think about rules for refactoring the code if needed. Perform a refactor, make sure tests stil pass. Make refactoring valueable, don't refactor just for the sake of refactoring.
+        7.  Commit changes to local git again.
+        8.  **Submits the work for review.**
     * **Handoff:** Hands off to the Code Reviewer.
 
 5.  **Code Reviewer (`@10_CODE_REVIEWER.md`)**
